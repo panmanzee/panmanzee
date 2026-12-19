@@ -1,12 +1,12 @@
-# Hi, I'm Pan 👋
+# Hello, I'm Pan! 👋
 
-I'm a Computer Engineering student at KMITL in Bangkok, Thailand.
+Welcome to my GitHub. I'm a third-year Computer Engineering student at KMITL in Bangkok, Thailand.
 
 I enjoy networking, cloud and security, and I like understanding how things work from the ground up. At home I run a small Proxmox homelab on spare hardware, which is where I practise and learn.
 
 **A bit about me**
 
-- 🎓 Studying Computer Engineering at KMITL
+- 🎓 Year 3, Computer Engineering at KMITL
 - 🌐 Interested in networking, cloud and security
 - 🗣️ Thai and English
 - 🔎 Looking for an internship in networking, cloud or security
