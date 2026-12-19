@@ -1,15 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="194" viewBox="0 0 420 194" role="img" aria-label="pan-company-network">
 <rect x="0.5" y="0.5" width="419" height="183" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
-<rect x="20" y="24" width="3" height="16" rx="1.5" fill="#0969da"/>
-<text x="32" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1f2328">pan-company-network</text>
-<text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">A company network with HQ, branch and ISP, defined and</text>
-<text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">deployed as code.</text>
-<rect x="22" y="118" width="94" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="69.0" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Containerlab</text>
-<rect x="124" y="118" width="38" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="143.0" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">FRR</text>
-<rect x="170" y="118" width="69" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="204.5" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">SR Linux</text>
-<rect x="247" y="118" width="63" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="278.5" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Ansible</text>
+<rect x="0.5" y="14" width="3.5" height="156" rx="1.75" fill="#0969da"/>
+<text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1f2328">pan-company-network</text>
+<rect x="320" y="24" width="82" height="20" rx="10" fill="none" stroke="#0969da"/>
+<text x="361.0" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#0969da">Networking</text>
+<text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">A company network with HQ, branch and ISP, defined and</text>
+<text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">deployed as code.</text>
+<rect x="24" y="120" width="94" height="22" rx="6" fill="#f6f8fa"/>
+<text x="71.0" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Containerlab</text>
+<rect x="126" y="120" width="38" height="22" rx="6" fill="#f6f8fa"/>
+<text x="145.0" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">FRR</text>
+<rect x="172" y="120" width="69" height="22" rx="6" fill="#f6f8fa"/>
+<text x="206.5" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">SR Linux</text>
+<rect x="249" y="120" width="63" height="22" rx="6" fill="#f6f8fa"/>
+<text x="280.5" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Ansible</text>
 </svg>

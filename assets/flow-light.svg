@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="232" viewBox="0 0 1000 232" role="img" aria-label="Delivery flow from git push to the internet">
+<style>@media (prefers-reduced-motion: reduce){.anim{display:none}}</style>
+<rect x="0.5" y="0.5" width="999" height="231" rx="14" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="20" y="34" width="134" height="50" rx="10" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="87.0" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">git push</text>
+<text x="87.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">commit to main</text>
+<line x1="158" y1="59" x2="179" y2="59" stroke="#59636e" stroke-width="2" stroke-dasharray="4 4"><animate class="anim" attributeName="stroke-dashoffset" from="8" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+<path d="M177 53 L186 59 L177 65" fill="none" stroke="#59636e" stroke-width="2"/>
+<rect x="185" y="34" width="134" height="50" rx="10" fill="#f6f8fa" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="252.0" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">GitHub Actions</text>
+<text x="252.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">build + Trivy scan</text>
+<line x1="323" y1="59" x2="344" y2="59" stroke="#59636e" stroke-width="2" stroke-dasharray="4 4"><animate class="anim" attributeName="stroke-dashoffset" from="8" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+<path d="M342 53 L351 59 L342 65" fill="none" stroke="#59636e" stroke-width="2"/>
+<rect x="350" y="34" width="134" height="50" rx="10" fill="#f6f8fa" stroke="#1f2328" stroke-width="1.5"/>
+<text x="417.0" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">GHCR</text>
+<text x="417.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">image registry</text>
+<line x1="488" y1="59" x2="509" y2="59" stroke="#59636e" stroke-width="2" stroke-dasharray="4 4"><animate class="anim" attributeName="stroke-dashoffset" from="8" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+<path d="M507 53 L516 59 L507 65" fill="none" stroke="#59636e" stroke-width="2"/>
+<rect x="515" y="34" width="134" height="50" rx="10" fill="#f6f8fa" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="582.0" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Coolify</text>
+<text x="582.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">deploys containers</text>
+<line x1="653" y1="59" x2="674" y2="59" stroke="#59636e" stroke-width="2" stroke-dasharray="4 4"><animate class="anim" attributeName="stroke-dashoffset" from="8" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+<path d="M672 53 L681 59 L672 65" fill="none" stroke="#59636e" stroke-width="2"/>
+<rect x="680" y="34" width="134" height="50" rx="10" fill="#f6f8fa" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="747.0" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Traefik</text>
+<text x="747.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">routes by hostname</text>
+<line x1="818" y1="59" x2="839" y2="59" stroke="#59636e" stroke-width="2" stroke-dasharray="4 4"><animate class="anim" attributeName="stroke-dashoffset" from="8" to="0" dur="0.9s" repeatCount="indefinite"/></line>
+<path d="M837 53 L846 59 L837 65" fill="none" stroke="#59636e" stroke-width="2"/>
+<rect x="845" y="34" width="134" height="50" rx="10" fill="#f6f8fa" stroke="#0969da" stroke-width="1.5"/>
+<text x="912.0" y="64" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">Cloudflare Tunnel</text>
+<text x="912.0" y="106" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">outbound only</text>
+<rect x="20" y="148" width="464" height="40" rx="10" fill="none" stroke="#bc4c00" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="252.0" y="173" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#bc4c00">GitHub: build, scan, publish</text>
+<rect x="515" y="148" width="464" height="40" rx="10" fill="none" stroke="#1a7f37" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="747.0" y="173" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1a7f37">Self-hosted on Proxmox: provisioned with Terraform and Ansible</text>
+<text x="980" y="220" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Simplified from my portfolio and pandeploy setups</text>
+</svg>

@@ -1,17 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="194" viewBox="0 0 420 194" role="img" aria-label="aws-delivery-platform">
 <rect x="0.5" y="0.5" width="419" height="183" rx="10" fill="#ffffff" stroke="#d1d9e0"/>
-<rect x="20" y="24" width="3" height="16" rx="1.5" fill="#0969da"/>
-<text x="32" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1f2328">aws-delivery-platform</text>
-<text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">Delivery platform on AWS, run locally on LocalStack,</text>
-<text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">with security scanning and SLO monitoring.</text>
-<rect x="22" y="118" width="75" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="59.5" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Terraform</text>
-<rect x="105" y="118" width="106" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="158.0" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">GitHub Actions</text>
-<rect x="219" y="118" width="51" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="244.5" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Trivy</text>
-<rect x="278" y="118" width="82" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="319.0" y="133" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Prometheus</text>
-<rect x="22" y="146" width="82" height="22" rx="11" fill="#f6f8fa" stroke="#d1d9e0"/>
-<text x="63.0" y="161" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">LocalStack</text>
+<rect x="0.5" y="14" width="3.5" height="156" rx="1.75" fill="#1a7f37"/>
+<text x="24" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#1f2328">aws-delivery-platform</text>
+<rect x="333" y="24" width="69" height="20" rx="10" fill="none" stroke="#bc4c00"/>
+<text x="367.5" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#bc4c00">Security</text>
+<rect x="277" y="24" width="50" height="20" rx="10" fill="none" stroke="#1a7f37"/>
+<text x="302.0" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#1a7f37">Cloud</text>
+<text x="24" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">Delivery platform on AWS, run locally on LocalStack,</text>
+<text x="24" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#59636e">with security scanning and SLO monitoring.</text>
+<rect x="24" y="120" width="75" height="22" rx="6" fill="#f6f8fa"/>
+<text x="61.5" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Terraform</text>
+<rect x="107" y="120" width="106" height="22" rx="6" fill="#f6f8fa"/>
+<text x="160.0" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">GitHub Actions</text>
+<rect x="221" y="120" width="51" height="22" rx="6" fill="#f6f8fa"/>
+<text x="246.5" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Trivy</text>
+<rect x="280" y="120" width="82" height="22" rx="6" fill="#f6f8fa"/>
+<text x="321.0" y="135" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">Prometheus</text>
+<rect x="24" y="148" width="82" height="22" rx="6" fill="#f6f8fa"/>
+<text x="65.0" y="163" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#3d444d">LocalStack</text>
 </svg>

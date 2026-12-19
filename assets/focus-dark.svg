@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="168" viewBox="0 0 1000 168" role="img" aria-label="Focus areas">
+<rect x="0.5" y="0.5" width="320" height="167" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M12.5 0.5 H308.5 A12 12 0 0 1 320.5 12.5 V14 H0.5 V12.5 A12 12 0 0 1 12.5 0.5Z" fill="#4493f8"/>
+<text x="22.5" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Networking</text>
+<circle cx="27.5" cy="76" r="3" fill="#4493f8"/>
+<text x="40.5" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Routing and segment routing</text>
+<circle cx="27.5" cy="102" r="3" fill="#4493f8"/>
+<text x="40.5" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Network automation, drift detection</text>
+<circle cx="27.5" cy="128" r="3" fill="#4493f8"/>
+<text x="40.5" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Reproducible labs with Containerlab</text>
+<rect x="340.5" y="0.5" width="320" height="167" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M352.5 0.5 H648.5 A12 12 0 0 1 660.5 12.5 V14 H340.5 V12.5 A12 12 0 0 1 352.5 0.5Z" fill="#3fb950"/>
+<text x="362.5" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Cloud</text>
+<circle cx="367.5" cy="76" r="3" fill="#3fb950"/>
+<text x="380.5" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Infrastructure as code with Terraform</text>
+<circle cx="367.5" cy="102" r="3" fill="#3fb950"/>
+<text x="380.5" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">CI/CD pipelines</text>
+<circle cx="367.5" cy="128" r="3" fill="#3fb950"/>
+<text x="380.5" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Observability: Prometheus, Grafana</text>
+<rect x="680.5" y="0.5" width="320" height="167" rx="12" fill="#0d1117" stroke="#30363d"/>
+<path d="M692.5 0.5 H988.5 A12 12 0 0 1 1000.5 12.5 V14 H680.5 V12.5 A12 12 0 0 1 692.5 0.5Z" fill="#f0883e"/>
+<text x="702.5" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Security</text>
+<circle cx="707.5" cy="76" r="3" fill="#f0883e"/>
+<text x="720.5" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Container image scanning with Trivy</text>
+<circle cx="707.5" cy="102" r="3" fill="#f0883e"/>
+<text x="720.5" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Zero-trust access via Cloudflare Tunnel</text>
+<circle cx="707.5" cy="128" r="3" fill="#f0883e"/>
+<text x="720.5" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#9198a1">Keyless CI auth with OIDC</text>
+</svg>

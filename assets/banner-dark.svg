@@ -1,25 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Pan, Computer Engineering at KMITL">
-<rect x="0.5" y="0.5" width="999" height="219" rx="14" fill="#0d1117" stroke="#30363d"/>
-<line x1="690" y1="70" x2="780" y2="40" stroke="#30363d" stroke-width="1.5"/>
-<line x1="780" y1="40" x2="850" y2="105" stroke="#30363d" stroke-width="1.5"/>
-<line x1="690" y1="70" x2="760" y2="140" stroke="#30363d" stroke-width="1.5"/>
-<line x1="850" y1="105" x2="760" y2="140" stroke="#30363d" stroke-width="1.5"/>
-<line x1="780" y1="40" x2="930" y2="60" stroke="#30363d" stroke-width="1.5"/>
-<line x1="850" y1="105" x2="900" y2="170" stroke="#30363d" stroke-width="1.5"/>
-<line x1="760" y1="140" x2="640" y2="150" stroke="#30363d" stroke-width="1.5"/>
-<line x1="760" y1="140" x2="820" y2="190" stroke="#30363d" stroke-width="1.5"/>
-<line x1="850" y1="105" x2="930" y2="60" stroke="#30363d" stroke-width="1.5"/>
-<line x1="900" y1="170" x2="820" y2="190" stroke="#30363d" stroke-width="1.5"/>
-<line x1="690" y1="70" x2="640" y2="150" stroke="#30363d" stroke-width="1.5"/>
-<circle cx="690" cy="70" r="4" fill="#0d1117" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="780" cy="40" r="4" fill="#0d1117" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="850" cy="105" r="6" fill="#4493f8" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="760" cy="140" r="6" fill="#4493f8" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="930" cy="60" r="4" fill="#0d1117" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="900" cy="170" r="4" fill="#0d1117" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="640" cy="150" r="4" fill="#0d1117" stroke="#4493f8" stroke-width="1.5"/>
-<circle cx="820" cy="190" r="4" fill="#0d1117" stroke="#4493f8" stroke-width="1.5"/>
-<text x="56" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#e6edf3">Pan</text>
-<text x="56" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#9198a1">Computer Engineering student at KMITL</text>
-<text x="56" y="164" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#4493f8">networking  /  cloud  /  security</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Pan: networking, cloud, security">
+<style>@media (prefers-reduced-motion: reduce){.anim{display:none}}</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#101a2b"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/></pattern></defs>
+<rect x="0.5" y="0.5" width="999" height="259" rx="14" fill="url(#g)" stroke="#30363d"/>
+<rect x="0.5" y="0.5" width="999" height="259" rx="14" fill="url(#grid)"/>
+<line x1="600" y1="60" x2="700" y2="110" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="700" y1="110" x2="800" y2="55" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="800" y1="55" x2="880" y2="120" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="700" y1="110" x2="760" y2="190" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="760" y1="190" x2="880" y2="120" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="650" y1="200" x2="760" y2="190" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="600" y1="60" x2="555" y2="140" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="555" y1="140" x2="650" y2="200" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="700" y1="110" x2="650" y2="200" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="880" y1="120" x2="940" y2="205" stroke="#2d3b52" stroke-width="1.5"/>
+<line x1="760" y1="190" x2="940" y2="205" stroke="#2d3b52" stroke-width="1.5"/>
+<g class="anim">
+<circle r="3.2" fill="#4493f8"><animateMotion dur="3.2s" begin="0.0s" repeatCount="indefinite" path="M600 60 L700 110"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.2s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#4493f8"><animateMotion dur="4.1000000000000005s" begin="0.7s" repeatCount="indefinite" path="M700 110 L800 55"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.1000000000000005s" begin="0.7s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#3fb950"><animateMotion dur="5.0s" begin="1.4s" repeatCount="indefinite" path="M800 55 L880 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5.0s" begin="1.4s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#4493f8"><animateMotion dur="5.9s" begin="2.1s" repeatCount="indefinite" path="M700 110 L760 190"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5.9s" begin="2.1s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#f0883e"><animateMotion dur="3.2s" begin="2.8s" repeatCount="indefinite" path="M760 190 L880 120"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.2s" begin="2.8s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#4493f8"><animateMotion dur="4.1000000000000005s" begin="0.5s" repeatCount="indefinite" path="M650 200 L760 190"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.1000000000000005s" begin="0.5s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#4493f8"><animateMotion dur="5.0s" begin="1.2s" repeatCount="indefinite" path="M600 60 L555 140"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5.0s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#3fb950"><animateMotion dur="5.9s" begin="1.9s" repeatCount="indefinite" path="M555 140 L650 200"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5.9s" begin="1.9s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#4493f8"><animateMotion dur="3.2s" begin="2.6s" repeatCount="indefinite" path="M700 110 L650 200"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3.2s" begin="2.6s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#3fb950"><animateMotion dur="4.1000000000000005s" begin="0.3s" repeatCount="indefinite" path="M880 120 L940 205"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="4.1000000000000005s" begin="0.3s" repeatCount="indefinite"/></circle>
+<circle r="3.2" fill="#f0883e"><animateMotion dur="5.0s" begin="1.0s" repeatCount="indefinite" path="M760 190 L940 205"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="5.0s" begin="1.0s" repeatCount="indefinite"/></circle>
+</g>
+<circle cx="600" cy="60" r="7" fill="#0d1117" stroke="#4493f8" stroke-width="2"/>
+<circle cx="600" cy="60" r="3" fill="#4493f8"/>
+<g class="anim"><circle cx="600" cy="60" r="7" fill="none" stroke="#4493f8" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="0.00s" repeatCount="indefinite"/></circle></g>
+<circle cx="700" cy="110" r="7" fill="#0d1117" stroke="#4493f8" stroke-width="2"/>
+<circle cx="700" cy="110" r="3" fill="#4493f8"/>
+<g class="anim"><circle cx="700" cy="110" r="7" fill="none" stroke="#4493f8" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="0.45s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="0.45s" repeatCount="indefinite"/></circle></g>
+<circle cx="800" cy="55" r="7" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<circle cx="800" cy="55" r="3" fill="#3fb950"/>
+<g class="anim"><circle cx="800" cy="55" r="7" fill="none" stroke="#3fb950" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="0.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="0.90s" repeatCount="indefinite"/></circle></g>
+<circle cx="880" cy="120" r="7" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<circle cx="880" cy="120" r="3" fill="#3fb950"/>
+<g class="anim"><circle cx="880" cy="120" r="7" fill="none" stroke="#3fb950" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="1.35s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="1.35s" repeatCount="indefinite"/></circle></g>
+<circle cx="760" cy="190" r="7" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<circle cx="760" cy="190" r="3" fill="#f0883e"/>
+<g class="anim"><circle cx="760" cy="190" r="7" fill="none" stroke="#f0883e" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="1.80s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="1.80s" repeatCount="indefinite"/></circle></g>
+<circle cx="650" cy="200" r="7" fill="#0d1117" stroke="#4493f8" stroke-width="2"/>
+<circle cx="650" cy="200" r="3" fill="#4493f8"/>
+<g class="anim"><circle cx="650" cy="200" r="7" fill="none" stroke="#4493f8" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="2.25s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="2.25s" repeatCount="indefinite"/></circle></g>
+<circle cx="940" cy="205" r="7" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<circle cx="940" cy="205" r="3" fill="#f0883e"/>
+<g class="anim"><circle cx="940" cy="205" r="7" fill="none" stroke="#f0883e" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="2.70s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="2.70s" repeatCount="indefinite"/></circle></g>
+<circle cx="555" cy="140" r="7" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<circle cx="555" cy="140" r="3" fill="#3fb950"/>
+<g class="anim"><circle cx="555" cy="140" r="7" fill="none" stroke="#3fb950" stroke-width="1.5"><animate attributeName="r" values="7;17" dur="3.6s" begin="3.15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.55;0" dur="3.6s" begin="3.15s" repeatCount="indefinite"/></circle></g>
+<text x="56" y="104" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#e6edf3">Pan</text>
+<text x="58" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#9198a1">Computer Engineering student at KMITL</text>
+<text x="58" y="186" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15"><tspan fill="#4493f8">networking</tspan><tspan fill="#9198a1">  /  </tspan><tspan fill="#3fb950">cloud</tspan><tspan fill="#9198a1">  /  </tspan><tspan fill="#f0883e">security</tspan></text>
 </svg>
