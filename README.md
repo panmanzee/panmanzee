@@ -12,6 +12,8 @@ I enjoy networking, cloud and security, and I love learning how things work from
 - 🗣️ Thai and English
 - 🔎 Looking for an internship in networking, cloud or security
 
-**Say hello**
+**Contact**
 
-I'm always happy to connect and chat. You can find me on [LinkedIn](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413).
+I'm always happy to connect and chat.
+
+- LinkedIn: [linkedin.com/in/pongpanot-sribenjaluk-802346413](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413)
