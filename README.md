@@ -14,6 +14,10 @@ I enjoy networking, cloud and security, and I love learning how things work from
 
 **Contact**
 
-I'm always happy to connect and chat.
+I'm always happy to connect and chat. Feel free to reach out on any of these:
 
-- LinkedIn: [linkedin.com/in/pongpanot-sribenjaluk-802346413](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413)
+- 💼 LinkedIn: [Pongpanot Sribenjaluk](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413)
+- 💬 Discord: [panmanzee](https://discord.com/users/546353067319361536)
+- 📸 Instagram: [@pmz_napwok](https://www.instagram.com/pmz_napwok/)
+- 👥 Facebook: [mrpan.pan.319](https://www.facebook.com/mrpan.pan.319)
+- 🟢 LINE: [kowpanj2](https://line.me/ti/p/cUDLRaXshS)
