@@ -1,14 +1,17 @@
-## Hi, I'm Pan
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Pan, Computer Engineering at KMITL" src="assets/banner-light.svg" width="100%"></picture></p>
 
-Computer Engineering student at KMITL, Thailand. I work on networking, cloud and security, and I like describing infrastructure as code so it can be rebuilt, reviewed and tested.
+I'm a Computer Engineering student at KMITL in Thailand. I work on networking, cloud and security, and I like describing infrastructure as code so it can be rebuilt, reviewed and tested.
 
-### Selected work
+### Projects
 
-- **[pandeploy](https://github.com/panmanzee/pandeploy)**: a self-hosted mini-PaaS that deploys containers or rents VMs on a single Proxmox home server. Built with FastAPI, Coolify, Traefik and Cloudflare Tunnel. [Live](https://app.pandeploy.dev)
-- **[pan-company-network](https://github.com/panmanzee/pan-company-network)**: a company network (HQ, branch and ISP) defined as code with Containerlab, FRR, SR Linux and Ansible.
-- **[aws-delivery-platform](https://github.com/panmanzee/aws-delivery-platform)**: a delivery platform on AWS, run on LocalStack, using Terraform, GitHub Actions OIDC, Trivy and Prometheus SLOs.
-- **[panhomelab-iac](https://github.com/panmanzee/panhomelab-iac)**: my Proxmox homelab managed with Terraform and Ansible.
-- **[netops-platform](https://github.com/panmanzee/netops-platform)**: network automation and monitoring with a source of truth, validation, drift detection and alerts.
+<p align="center">
+<a href="https://github.com/panmanzee/pandeploy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pandeploy-dark.svg"><img alt="pandeploy" src="assets/card-pandeploy-light.svg" width="49%"></picture></a>
+<a href="https://github.com/panmanzee/pan-company-network"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pan-company-network-dark.svg"><img alt="pan-company-network" src="assets/card-pan-company-network-light.svg" width="49%"></picture></a>
+<a href="https://github.com/panmanzee/aws-delivery-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-aws-delivery-platform-dark.svg"><img alt="aws-delivery-platform" src="assets/card-aws-delivery-platform-light.svg" width="49%"></picture></a>
+<a href="https://github.com/panmanzee/panhomelab-iac"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-panhomelab-iac-dark.svg"><img alt="panhomelab-iac" src="assets/card-panhomelab-iac-light.svg" width="49%"></picture></a>
+<a href="https://github.com/panmanzee/netops-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-netops-platform-dark.svg"><img alt="netops-platform" src="assets/card-netops-platform-light.svg" width="49%"></picture></a>
+<a href="https://github.com/panmanzee/homelab-hub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-homelab-hub-dark.svg"><img alt="homelab-hub" src="assets/card-homelab-hub-light.svg" width="49%"></picture></a>
+</p>
 
 ### Focus
 
