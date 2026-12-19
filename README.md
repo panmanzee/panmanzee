@@ -1,5 +1,12 @@
-<p align="center"><img src="assets/hero.svg" alt="Pan. Computer Engineering student at KMITL, Bangkok." width="100%"></p>
+# Pan
 
-<p align="center"><img src="assets/credits.svg" alt="Starring Pan. Studying Computer Engineering at KMITL. Set in Bangkok. Genre: networking, cloud, security. Rated: open to internships." width="100%"></p>
+Computer Engineering student at KMITL, Bangkok, Thailand.
 
-<p align="center"><a href="https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413"><img src="assets/end.svg" alt="To be continued. Connect on LinkedIn." width="100%"></a></p>
+I'm interested in networking, cloud and security. I run a Proxmox homelab on spare hardware and enjoy working out how things fit together.
+
+- **Studying:** Computer Engineering, KMITL
+- **Interests:** networking, cloud, security
+- **Languages:** Thai, English
+- **Looking for:** internships in networking, cloud or security
+
+LinkedIn: [linkedin.com/in/pongpanot-sribenjaluk-802346413](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413)
