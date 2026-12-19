@@ -1,12 +1,16 @@
-# Pan
+# Hi, I'm Pan 👋
 
-Computer Engineering student at KMITL, Bangkok, Thailand.
+I'm a Computer Engineering student at KMITL in Bangkok, Thailand.
 
-I'm interested in networking, cloud and security. I run a Proxmox homelab on spare hardware and enjoy working out how things fit together.
+I enjoy networking, cloud and security, and I like understanding how things work from the ground up. At home I run a small Proxmox homelab on spare hardware, which is where I practise and learn.
 
-- **Studying:** Computer Engineering, KMITL
-- **Interests:** networking, cloud, security
-- **Languages:** Thai, English
-- **Looking for:** internships in networking, cloud or security
+**A bit about me**
 
-LinkedIn: [linkedin.com/in/pongpanot-sribenjaluk-802346413](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413)
+- 🎓 Studying Computer Engineering at KMITL
+- 🌐 Interested in networking, cloud and security
+- 🗣️ Thai and English
+- 🔎 Looking for an internship in networking, cloud or security
+
+**Say hello**
+
+I'm always happy to connect and chat. You can find me on [LinkedIn](https://www.linkedin.com/in/pongpanot-sribenjaluk-802346413).
