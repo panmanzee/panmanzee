@@ -14,7 +14,6 @@ I enjoy networking, cloud and security, and I love learning how things work from
 
 **Skills**
 
-*What I work with now*
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white)
@@ -26,9 +25,6 @@ I enjoy networking, cloud and security, and I love learning how things work from
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Containerlab](https://img.shields.io/badge/Containerlab-1D63ED?style=for-the-badge)
 ![FRRouting](https://img.shields.io/badge/FRRouting-1793D1?style=for-the-badge)
-
-*Used in projects and courses*
-
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
