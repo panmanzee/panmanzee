@@ -2,15 +2,15 @@
 
 Welcome to my GitHub. I'm a third-year Computer Engineering student at KMITL in Bangkok, Thailand.
 
-I enjoy DevOps, cloud, networking and security, and I love learning how things work from the ground up. I'm always looking for ways to grow, and my small Proxmox homelab, built on spare hardware, is where I practise, experiment and learn something new every week.
+I enjoy networking, cloud and security, and I love learning how things work from the ground up. I'm aiming for a career as a DevOps engineer, and I'm always looking for ways to grow. My small Proxmox homelab, built on spare hardware, is where I practise, experiment and learn something new every week.
 
 ## About me
 
 - 🎓 Year 3, Computer Engineering at KMITL
-- 🌐 Interested in DevOps, cloud, networking and security
+- 🌐 Interested in networking, cloud and security
 - 🌱 Always learning and improving
 - 🗣️ Thai and English
-- 🔎 Looking for an Internship and Co-op in networking, cloud or security
+- 🔎 Looking for an Internship and Co-op as a DevOps, cloud or network engineer
 
 ## Skills
 
