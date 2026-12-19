@@ -10,7 +10,7 @@ I enjoy networking, cloud and security, and I love learning how things work from
 - 🌐 Interested in networking, cloud and security
 - 🌱 Always learning and improving
 - 🗣️ Thai and English
-- 🔎 Looking for an internship in networking, cloud or security
+- 🔎 Looking for an Internship and Co-op in networking, cloud or security
 
 ## Skills
 
