@@ -2,12 +2,12 @@
 
 Welcome to my GitHub. I'm a third-year Computer Engineering student at KMITL in Bangkok, Thailand.
 
-I enjoy networking, cloud and security, and I love learning how things work from the ground up. I'm always looking for ways to grow, and my small Proxmox homelab, built on spare hardware, is where I practise, experiment and learn something new every week.
+I enjoy DevOps, cloud, networking and security, and I love learning how things work from the ground up. I'm always looking for ways to grow, and my small Proxmox homelab, built on spare hardware, is where I practise, experiment and learn something new every week.
 
 ## About me
 
 - 🎓 Year 3, Computer Engineering at KMITL
-- 🌐 Interested in networking, cloud and security
+- 🌐 Interested in DevOps, cloud, networking and security
 - 🌱 Always learning and improving
 - 🗣️ Thai and English
 - 🔎 Looking for an Internship and Co-op in networking, cloud or security
@@ -29,6 +29,17 @@ I enjoy networking, cloud and security, and I love learning how things work from
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
 
+## Projects
+
+### [pandeploy](https://github.com/panmanzee/pandeploy)
+A Heroku-style platform-as-a-service on one home server. A FastAPI portal drives Coolify and Traefik to run customer containers with per-plan CPU and RAM limits, and clones VMs on Proxmox with cloud-init. All public traffic enters through a Cloudflare Tunnel, so no router ports are open.
+
+### [pan-company-network](https://github.com/panmanzee/pan-company-network)
+A company network (HQ, branch and ISP) defined as code. One YAML file renders the router configs with Jinja2, Containerlab runs them, and Ansible applies and verifies them idempotently. It has dual-ISP eBGP with BFD failover in 0.7 s, WireGuard and OSPF between sites, nftables firewalls, Prometheus and Grafana monitoring, and pytest checks in CI.
+
+### [aws-delivery-platform](https://github.com/panmanzee/aws-delivery-platform)
+GitOps delivery for a FastAPI service. GitHub Actions runs tests, Trivy scans and Terraform validation, then pushes the image to GHCR, and Argo CD syncs it to Kubernetes (kind). Terraform builds the AWS network on LocalStack, and Prometheus SLO burn-rate alerts drive a rollback drill.
+
 ## Contact
 
 I'm always happy to connect and chat. Feel free to reach out on any of these:
@@ -38,11 +49,3 @@ I'm always happy to connect and chat. Feel free to reach out on any of these:
 - 📸 Instagram: [@pmz_napwok](https://www.instagram.com/pmz_napwok/)
 - 👥 Facebook: [mrpan.pan.319](https://www.facebook.com/mrpan.pan.319)
 - 🟢 LINE: [kowpanj2](https://line.me/ti/p/cUDLRaXshS)
-
-## Projects
-
-| Project | What it is |
-|---|---|
-| [pandeploy](https://github.com/panmanzee/pandeploy) | Self-hosted mini-PaaS: deploy containers or rent VMs on one Proxmox home server |
-| [pan-company-network](https://github.com/panmanzee/pan-company-network) | A company network (HQ, branch, ISP) defined and deployed as code |
-| [aws-delivery-platform](https://github.com/panmanzee/aws-delivery-platform) | A delivery platform on AWS, run locally on LocalStack, with security scanning |
