@@ -52,9 +52,9 @@ I build and break things in a Proxmox homelab, then write them down as code.
 
 </div>
 
-**Networking:** Containerlab · FRR · SR Linux · routing and segment routing labs
-**Cloud and DevOps:** Terraform · CI/CD · GitHub Actions OIDC · observability (Prometheus, Grafana)
-**Security:** container scanning with Trivy · Cloudflare Tunnel (no open ports) · secrets kept out of repos
+- **Networking:** Containerlab · FRR · SR Linux · routing and segment routing labs
+- **Cloud and DevOps:** Terraform · CI/CD · GitHub Actions OIDC · observability (Prometheus, Grafana)
+- **Security:** container scanning with Trivy · Cloudflare Tunnel (no open ports) · secrets kept out of repos
 
 ## GitHub stats
 
