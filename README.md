@@ -32,23 +32,21 @@ I enjoy networking, cloud and security, and I love learning how things work from
 ## Projects
 
 ### [pandeploy](https://github.com/panmanzee/pandeploy)
-**In plain words:** a mini cloud platform I built and run at home, where people can sign up and put their app online in about a minute.
+**a mini cloud platform I built and run at home, where people can sign up and put their app online in about a minute.**
 
-**Technical:** a Heroku-style platform-as-a-service on one home server. A FastAPI portal drives Coolify and Traefik to run customer containers with per-plan CPU and RAM limits, and clones VMs on Proxmox with cloud-init. All public traffic enters through a Cloudflare Tunnel, so no router ports are open.
+a Heroku-style platform-as-a-service on one home server. A FastAPI portal drives Coolify and Traefik to run customer containers with per-plan CPU and RAM limits, and clones VMs on Proxmox with cloud-init. All public traffic enters through a Cloudflare Tunnel, so no router ports are open.
 
 ### [pan-company-network](https://github.com/panmanzee/pan-company-network)
-**In plain words:** a full company network (head office, a branch and an internet provider) that I build with code instead of manual setup, and it switches to a backup internet line in under a second if one fails.
+**a full company network (head office, a branch and an internet provider) that I build with code instead of manual setup, and it switches to a backup internet line in under a second if one fails.**
 
-**Technical:** one YAML file renders the router configs with Jinja2, Containerlab runs them, and Ansible applies and verifies them idempotently. It has dual-ISP eBGP with BFD failover in 0.7 s, WireGuard and OSPF between sites, nftables firewalls, Prometheus and Grafana monitoring, and pytest checks in CI.
+one YAML file renders the router configs with Jinja2, Containerlab runs them, and Ansible applies and verifies them idempotently. It has dual-ISP eBGP with BFD failover in 0.7 s, WireGuard and OSPF between sites, nftables firewalls, Prometheus and Grafana monitoring, and pytest checks in CI.
 
 ### [aws-delivery-platform](https://github.com/panmanzee/aws-delivery-platform)
-**In plain words:** an automatic pipeline that tests, secures and releases a web service, and lets me roll it back safely when something goes wrong.
+**an automatic pipeline that tests, secures and releases a web service, and lets me roll it back safely when something goes wrong.**
 
-**Technical:** GitOps delivery for a FastAPI service. GitHub Actions runs tests, Trivy scans and Terraform validation, then pushes the image to GHCR, and Argo CD syncs it to Kubernetes (kind). Terraform builds the AWS network on LocalStack, and Prometheus SLO burn-rate alerts drive a rollback drill.
+GitOps delivery for a FastAPI service. GitHub Actions runs tests, Trivy scans and Terraform validation, then pushes the image to GHCR, and Argo CD syncs it to Kubernetes (kind). Terraform builds the AWS network on LocalStack, and Prometheus SLO burn-rate alerts drive a rollback drill.
 
 ## Contact
-
-I'm always happy to connect and chat. Feel free to reach out on any of these:
 
 - 💼 LinkedIn: [Pongpanot Sribenjaluk](https://www.linkedin.com/in/pongpanot-sri)
 - 💬 Discord: [panmanzee](https://discord.com/users/546353067319361536)
