@@ -2,7 +2,7 @@
 
 Welcome to my GitHub. I'm a third-year Computer Engineering student at KMITL in Bangkok, Thailand.
 
-I enjoy networking, cloud and security, and I love learning how things work from the ground up. I'm aiming for a career as a DevOps engineer, and I'm always looking for ways to grow. My small Proxmox homelab, built on spare hardware, is where I practise, experiment and learn something new every week.
+I like learning new things and improving myself. So far I have built three projects: a practice company network with a backup internet line, a home server managed as code, and an automatic delivery pipeline for a web service, tested on a local AWS simulator. I'm looking for an internship and a co-op in network, cloud or DevOps, and I would be grateful for the opportunity.
 
 ## About me
 
@@ -32,17 +32,17 @@ I enjoy networking, cloud and security, and I love learning how things work from
 ## Projects
 
 ### [pandeploy](https://github.com/panmanzee/pandeploy)
-**a mini cloud platform I built and run at home, where people can sign up and put their app online in about a minute.**
+**Summary :** a mini cloud platform I built and run at home, where people can sign up and put their app online in about a minute.
 
 a Heroku-style platform-as-a-service on one home server. A FastAPI portal drives Coolify and Traefik to run customer containers with per-plan CPU and RAM limits, and clones VMs on Proxmox with cloud-init. All public traffic enters through a Cloudflare Tunnel, so no router ports are open.
 
 ### [pan-company-network](https://github.com/panmanzee/pan-company-network)
-**a full company network (head office, a branch and an internet provider) that I build with code instead of manual setup, and it switches to a backup internet line in under a second if one fails.**
+**Summary :** a full company network (head office, a branch and an internet provider) that I build with code instead of manual setup, and it switches to a backup internet line in under a second if one fails.
 
 one YAML file renders the router configs with Jinja2, Containerlab runs them, and Ansible applies and verifies them idempotently. It has dual-ISP eBGP with BFD failover in 0.7 s, WireGuard and OSPF between sites, nftables firewalls, Prometheus and Grafana monitoring, and pytest checks in CI.
 
 ### [aws-delivery-platform](https://github.com/panmanzee/aws-delivery-platform)
-**an automatic pipeline that tests, secures and releases a web service, and lets me roll it back safely when something goes wrong.**
+**Summary :** an automatic pipeline that tests, secures and releases a web service, and lets me roll it back safely when something goes wrong.
 
 GitOps delivery for a FastAPI service. GitHub Actions runs tests, Trivy scans and Terraform validation, then pushes the image to GHCR, and Argo CD syncs it to Kubernetes (kind). Terraform builds the AWS network on LocalStack, and Prometheus SLO burn-rate alerts drive a rollback drill.
 
