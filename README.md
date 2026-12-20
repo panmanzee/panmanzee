@@ -2,7 +2,7 @@
 
 Welcome to my GitHub. I'm a third-year Computer Engineering student at KMITL in Bangkok, Thailand.
 
-I like learning new things and improving myself. So far I have built three projects: a practice company network with a backup internet line, a home server managed as code, and an automatic delivery pipeline for a web service, tested on a local AWS simulator. I'm looking for an internship and a co-op in network, cloud or DevOps, and I would be grateful for the opportunity.
+I like learning new things and improving myself. So far I have built three projects: a practice company network with a backup internet line, a home server managed as code, and an automatic delivery pipeline for a web service, tested on a local AWS simulator.
 
 ## About me
 
@@ -10,7 +10,6 @@ I like learning new things and improving myself. So far I have built three proje
 - 🌐 Interested in networking, cloud and security
 - 🌱 Always learning and improving
 - 🗣️ Thai and English
-- 🔎 Looking for an Internship and Co-op as a DevOps, cloud or network engineer
 
 ## Skills
 
